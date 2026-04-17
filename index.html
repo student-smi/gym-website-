@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PowerFit Gym – Train Hard, Live Strong</title>
+  <meta name="description" content="PowerFit Gym – Complete workout plans, daily gym schedules, and exercise guides for muscle building and fitness." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">💪</span>
+        <span class="logo-text">POWER<span class="logo-accent">FIT</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#schedule" class="nav-link">Schedule</a></li>
+        <li><a href="#exercises" class="nav-link">Exercises</a></li>
+        <li><a href="#workout-plan" class="nav-link">Workout Plan</a></li>
+        <li><a href="#nutrition" class="nav-link">Nutrition</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🔥 Elite Fitness Program</div>
+      <h1 class="hero-title">
+        TRAIN LIKE A<br />
+        <span class="hero-accent">CHAMPION</span>
+      </h1>
+      <p class="hero-subtitle">Complete gym workout plans, exercise guides, and daily schedules — sab kuch ek jagah!</p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Exercises</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">6</span>
+          <span class="stat-label">Workout Days</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Levels</span>
+        </div>
+      </div>
+      <div class="hero-btns">
+        <a href="#schedule" class="btn btn-primary">View Schedule</a>
+        <a href="#exercises" class="btn btn-outline">See Exercises</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-indicator"></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ===== WEEKLY GYM SCHEDULE ===== -->
+  <section class="schedule-section" id="schedule">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">📅 Weekly Plan</span>
+        <h2 class="section-title">GYM SCHEDULE</h2>
+        <p class="section-sub">7-din ka complete gym plan — kaunsa din kya karna hai sabkuch yahan hai</p>
+      </div>
+
+      <div class="schedule-tabs">
+        <button class="tab-btn active" data-level="beginner">Beginner</button>
+        <button class="tab-btn" data-level="intermediate">Intermediate</button>
+        <button class="tab-btn" data-level="advanced">Advanced</button>
+      </div>
+
+      <div class="schedule-grid" id="scheduleGrid">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXERCISES SECTION ===== -->
+  <section class="exercises-section" id="exercises">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🏋️ Exercise Library</span>
+        <h2 class="section-title">ALL EXERCISES</h2>
+        <p class="section-sub">Har exercise ki complete guide — kaise karna hai, sets, reps sab</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-muscle="all">All</button>
+        <button class="filter-btn" data-muscle="chest">Chest</button>
+        <button class="filter-btn" data-muscle="back">Back</button>
+        <button class="filter-btn" data-muscle="shoulders">Shoulders</button>
+        <button class="filter-btn" data-muscle="arms">Arms</button>
+        <button class="filter-btn" data-muscle="legs">Legs</button>
+        <button class="filter-btn" data-muscle="abs">Abs</button>
+        <button class="filter-btn" data-muscle="cardio">Cardio</button>
+      </div>
+
+      <div class="exercises-grid" id="exercisesGrid">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORKOUT PLAN SECTION ===== -->
+  <section class="workout-plan-section" id="workout-plan">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">💪 Full Plan</span>
+        <h2 class="section-title">WORKOUT BREAKDOWN</h2>
+        <p class="section-sub">Har muscle group ke liye detail workout with sets & reps</p>
+      </div>
+      <div class="plan-grid" id="planGrid">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TIPS SECTION ===== -->
+  <section class="tips-section" id="nutrition">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🥗 Pro Tips</span>
+        <h2 class="section-title">NUTRITION & TIPS</h2>
+        <p class="section-sub">Gym ke saath sahi khana bhi zaroori hai</p>
+      </div>
+      <div class="tips-grid">
+        <div class="tip-card">
+          <div class="tip-icon">💧</div>
+          <h3>Hydration</h3>
+          <p>Workout se pehle, beech mein aur baad mein paani piyo. Kam se kam 3-4 litre per day.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">🥩</div>
+          <h3>Protein</h3>
+          <p>Body weight ke hisaab se protein lo — 1.5-2g per kg. Paneer, eggs, chicken, dal best sources hain.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">🍚</div>
+          <h3>Carbs</h3>
+          <p>Energy ke liye workout se pehle carbs lena zaroori hai. Rice, roti, banana best pre-workout food.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">😴</div>
+          <h3>Rest & Recovery</h3>
+          <p>Muscles gym mein nahi, rest mein grow karti hain. 7-8 ghante ki neend lena must hai.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">🔥</div>
+          <h3>Warm Up</h3>
+          <p>Har workout se pehle 10 min warm up karo — injury se bachao aur performance badhao.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">📈</div>
+          <h3>Progressive Overload</h3>
+          <p>Har hafte weight thoda thoda badhao. Yehi growth ka secret hai — body ko challenge karte raho.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXERCISE MODAL ===== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="exerciseModal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-content" id="modalContent">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CONTACT / FOOTER ===== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="logo-icon">💪</span>
+            <span class="logo-text">POWER<span class="logo-accent">FIT</span></span>
+          </div>
+          <p>Aapka fitness journey yahi se shuru hota hai. Train hard, stay consistent!</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#exercises">Exercises</a></li>
+            <li><a href="#workout-plan">Workout Plan</a></li>
+            <li><a href="#nutrition">Nutrition</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p>📍 JC Panchal Gym</p>
+          <p>📞 +91 98765 43210</p>
+          <p>📧 powerfit@gym.com</p>
+          <div class="social-links">
+            <a href="#" class="social-btn">Instagram</a>
+            <a href="#" class="social-btn">YouTube</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 PowerFit Gym. All rights reserved. | Designed with 💪 for fitness lovers</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
